@@ -1,0 +1,7429 @@
+{
+ "cases": [
+  {
+   "answers": {},
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false,
+    "note": "x",
+    "pick": "a"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.10",
+    "flag": true,
+    "note": "",
+    "pick": "a",
+    "qty": "0"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "flag": true,
+    "note": "n",
+    "pick": "b",
+    "qty": "1"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.10",
+    "flag": true,
+    "note": "n",
+    "pick": "b",
+    "qty": "1"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "device_kind": "walker",
+    "device_no": "D1",
+    "needs_delivery": false,
+    "quantity": "2",
+    "subsidy_amount": "0.10"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": "walker",
+    "device_no": "D1",
+    "needs_delivery": false,
+    "quantity": "2",
+    "subsidy_amount": "0.10"
+   },
+   "errors": [],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity",
+    "needs_delivery",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "device_no": "SHOULD_HIDE",
+    "emergency_contact": "138"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": "138",
+    "quantity": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "device_no"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": null,
+    "quantity": "0",
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "subsidy_amount"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "quantity": "0.5"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": null,
+    "device_no": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    },
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    },
+    {
+     "code": "decimal_precision",
+     "fieldId": "quantity"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "quantity": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": null,
+    "device_no": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    },
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {},
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "contact_note": "",
+    "device_kind": "wheelchair",
+    "device_no": "",
+    "emergency_contact": "",
+    "needs_delivery": true,
+    "quantity": 0,
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": "",
+    "device_kind": "wheelchair",
+    "device_no": "",
+    "quantity": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "subsidy_amount",
+    "needs_delivery",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "",
+    "device_kind": "wheelchair",
+    "quantity": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "needs_delivery": false,
+    "quantity": "1"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": "1",
+    "subsidy_amount": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "device_kind": "wheelchair"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "device_kind": "other",
+    "emergency_contact": ""
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": "other",
+    "device_no": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    }
+   ],
+   "ignoredHidden": [
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_no": "示例",
+    "emergency_contact": "示例"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": "示例",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "emergency_contact": "",
+    "quantity": "0"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": "",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "device_kind": "walker",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "subsidy_amount"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "contact_note": "",
+    "device_no": "",
+    "needs_delivery": false,
+    "quantity": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": "",
+    "device_kind": null,
+    "device_no": "",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    }
+   ],
+   "ignoredHidden": [
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "contact_note": "",
+    "device_kind": "other",
+    "emergency_contact": "",
+    "needs_delivery": false,
+    "quantity": "0"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": "",
+    "device_kind": "other",
+    "device_no": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    }
+   ],
+   "ignoredHidden": [
+    "needs_delivery",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "device_kind": "wheelchair",
+    "needs_delivery": false,
+    "quantity": "1"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": "1",
+    "subsidy_amount": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "device_no": "",
+    "emergency_contact": ""
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": "",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "contact_note": "",
+    "emergency_contact": "",
+    "quantity": "1"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": "",
+    "quantity": "1",
+    "subsidy_amount": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "contact_note": "",
+    "device_no": "示例",
+    "quantity": "1"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": "",
+    "quantity": "1",
+    "subsidy_amount": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "device_no"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "device_kind": "wheelchair",
+    "device_no": "",
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind",
+    "subsidy_amount"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "",
+    "device_kind": "walker",
+    "needs_delivery": true
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "device_no": "",
+    "quantity": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "emergency_contact": "",
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": null,
+    "device_no": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    },
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    }
+   ],
+   "ignoredHidden": [
+    "subsidy_amount",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "contact_note": "",
+    "quantity": "0"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": "",
+    "quantity": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_no": "示例",
+    "emergency_contact": "示例",
+    "quantity": "0"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": "示例",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "needs_delivery": true
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_kind": "other",
+    "device_no": "示例",
+    "needs_delivery": false,
+    "quantity": "1"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": "1",
+    "subsidy_amount": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "device_no": "",
+    "emergency_contact": "",
+    "needs_delivery": true,
+    "quantity": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": "",
+    "quantity": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "device_no",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "",
+    "device_kind": "wheelchair"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_kind": "other",
+    "device_no": "",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind",
+    "subsidy_amount"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "device_no": "示例",
+    "needs_delivery": false,
+    "quantity": "0",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": null,
+    "device_no": "示例",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    }
+   ],
+   "ignoredHidden": [
+    "subsidy_amount",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": null,
+    "device_no": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    },
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "contact_note": "示例",
+    "device_kind": "other",
+    "needs_delivery": true,
+    "quantity": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": "示例",
+    "device_kind": "other",
+    "device_no": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    }
+   ],
+   "ignoredHidden": [
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "device_kind": "other",
+    "device_no": "",
+    "emergency_contact": "",
+    "quantity": "0",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind",
+    "subsidy_amount",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_kind": "wheelchair",
+    "emergency_contact": "",
+    "needs_delivery": true,
+    "quantity": "0",
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": "",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "subsidy_amount",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "device_kind": "walker",
+    "emergency_contact": "",
+    "needs_delivery": true
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": "walker",
+    "device_no": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    }
+   ],
+   "ignoredHidden": [
+    "needs_delivery",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_no": "示例"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "device_kind": "wheelchair",
+    "device_no": "",
+    "needs_delivery": true,
+    "quantity": "0"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_kind": "other",
+    "device_no": "示例",
+    "emergency_contact": "示例",
+    "needs_delivery": false,
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": "示例",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind",
+    "subsidy_amount",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "device_kind": "wheelchair",
+    "emergency_contact": ""
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_no": "示例",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "subsidy_amount"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "contact_note": "示例",
+    "quantity": "0",
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": "示例",
+    "device_kind": null,
+    "device_no": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    },
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    }
+   ],
+   "ignoredHidden": [
+    "subsidy_amount"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "device_kind": "other",
+    "emergency_contact": ""
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": "other",
+    "device_no": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    }
+   ],
+   "ignoredHidden": [
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "device_kind": "walker",
+    "emergency_contact": "示例"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "device_no": "",
+    "emergency_contact": "示例",
+    "needs_delivery": false,
+    "quantity": "0"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": null,
+    "device_no": "",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    }
+   ],
+   "ignoredHidden": [
+    "needs_delivery",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "device_kind": "other",
+    "emergency_contact": "",
+    "quantity": "1"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": "other",
+    "device_no": null,
+    "needs_delivery": null,
+    "quantity": "1",
+    "subsidy_amount": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    },
+    {
+     "code": "required",
+     "fieldId": "needs_delivery"
+    }
+   ],
+   "ignoredHidden": [
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity",
+    "needs_delivery",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "device_kind": "wheelchair",
+    "device_no": "示例",
+    "emergency_contact": ""
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": "",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "",
+    "device_kind": "wheelchair",
+    "device_no": "示例",
+    "emergency_contact": "",
+    "needs_delivery": true,
+    "quantity": "1"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "",
+    "quantity": "1",
+    "subsidy_amount": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind",
+    "needs_delivery",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "contact_note": "",
+    "device_no": "示例",
+    "needs_delivery": true,
+    "quantity": 0,
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": "",
+    "quantity": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "device_no",
+    "subsidy_amount",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "contact_note": "示例",
+    "device_no": "示例",
+    "quantity": "0"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": "示例",
+    "quantity": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "device_no"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "needs_delivery": true,
+    "quantity": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "device_kind": "wheelchair",
+    "device_no": "",
+    "quantity": "0"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_no": "示例",
+    "emergency_contact": "示例",
+    "needs_delivery": false,
+    "quantity": "0"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": "示例",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "",
+    "device_no": "",
+    "quantity": "1",
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "",
+    "quantity": "1",
+    "subsidy_amount": "1.00"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "emergency_contact": "示例"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "quantity": "0",
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "subsidy_amount"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_kind": "walker",
+    "device_no": ""
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "",
+    "device_kind": "walker",
+    "emergency_contact": "",
+    "quantity": "0",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "subsidy_amount",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "device_kind": "walker",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "subsidy_amount"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "emergency_contact": ""
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": "",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "contact_note": "示例",
+    "device_kind": "other",
+    "needs_delivery": true
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": "示例",
+    "quantity": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "device_kind",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "device_kind": "walker",
+    "needs_delivery": true,
+    "quantity": 0,
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": "walker",
+    "device_no": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    }
+   ],
+   "ignoredHidden": [
+    "subsidy_amount",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "quantity": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": null,
+    "device_no": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    },
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "device_kind": "walker",
+    "needs_delivery": false,
+    "quantity": "1",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": "1",
+    "subsidy_amount": "0.00"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "quantity": "0"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "contact_note": "",
+    "emergency_contact": "示例",
+    "needs_delivery": false
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": "",
+    "quantity": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "needs_delivery",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_no": "",
+    "emergency_contact": "示例"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": "示例",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_no": "",
+    "emergency_contact": "",
+    "quantity": "0"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": "",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "needs_delivery": false,
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "subsidy_amount",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "device_kind": "other",
+    "device_no": "",
+    "emergency_contact": "",
+    "needs_delivery": true,
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind",
+    "subsidy_amount",
+    "needs_delivery",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "emergency_contact": "示例",
+    "needs_delivery": false,
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": "示例",
+    "quantity": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "subsidy_amount",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "device_kind": "walker",
+    "emergency_contact": "",
+    "needs_delivery": false,
+    "quantity": "0",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "subsidy_amount",
+    "needs_delivery",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": null,
+    "device_no": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    },
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "emergency_contact": "",
+    "needs_delivery": false,
+    "quantity": 0,
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": "",
+    "quantity": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "subsidy_amount",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_kind": "walker",
+    "device_no": "",
+    "quantity": "1",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": "1",
+    "subsidy_amount": "0.00"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "contact_note": "示例",
+    "emergency_contact": ""
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": "示例",
+    "quantity": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "device_kind": "wheelchair",
+    "needs_delivery": true
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "device_kind": "wheelchair",
+    "emergency_contact": "",
+    "quantity": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_no": "示例",
+    "needs_delivery": true,
+    "quantity": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "contact_note": "示例",
+    "device_no": "示例",
+    "emergency_contact": "",
+    "quantity": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": "示例",
+    "quantity": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "device_no",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "contact_note": "示例",
+    "device_kind": "other",
+    "needs_delivery": false
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": "示例",
+    "quantity": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "device_kind",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "contact_note": "",
+    "device_kind": "other",
+    "device_no": "示例",
+    "emergency_contact": "示例",
+    "quantity": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": "",
+    "device_kind": "other",
+    "device_no": "示例",
+    "quantity": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "device_kind": "walker",
+    "needs_delivery": false,
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "subsidy_amount",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "needs_delivery": true,
+    "quantity": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_kind": "wheelchair",
+    "quantity": 0,
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "subsidy_amount"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "device_no": "",
+    "needs_delivery": true,
+    "quantity": 0,
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "subsidy_amount",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "",
+    "device_kind": "wheelchair",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "subsidy_amount"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "needs_delivery": false,
+    "quantity": "0",
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "subsidy_amount",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "device_kind": "walker",
+    "needs_delivery": false
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "needs_delivery": false,
+    "quantity": "1"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": "1",
+    "subsidy_amount": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "needs_delivery": false,
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "subsidy_amount",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "subsidy_amount"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "contact_note": "",
+    "device_no": "",
+    "emergency_contact": "示例",
+    "needs_delivery": false,
+    "quantity": "0",
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": "",
+    "device_kind": null,
+    "device_no": "",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    }
+   ],
+   "ignoredHidden": [
+    "subsidy_amount",
+    "needs_delivery",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "contact_note": "",
+    "device_kind": "other",
+    "device_no": "示例",
+    "emergency_contact": "",
+    "quantity": "1",
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": "",
+    "device_kind": "other",
+    "device_no": "示例",
+    "needs_delivery": null,
+    "quantity": "1",
+    "subsidy_amount": "1.00"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "needs_delivery"
+    }
+   ],
+   "ignoredHidden": [
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity",
+    "needs_delivery",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "emergency_contact": "",
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "subsidy_amount",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "device_kind": "other",
+    "device_no": "示例",
+    "needs_delivery": false
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": "other",
+    "device_no": "示例",
+    "quantity": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "emergency_contact": "",
+    "quantity": "0"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": null,
+    "device_no": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    },
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    }
+   ],
+   "ignoredHidden": [
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "",
+    "device_kind": "walker",
+    "device_no": "示例",
+    "needs_delivery": true
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "contact_note": "示例",
+    "device_no": "示例",
+    "quantity": "1"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": "示例",
+    "device_kind": null,
+    "device_no": "示例",
+    "needs_delivery": null,
+    "quantity": "1",
+    "subsidy_amount": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    },
+    {
+     "code": "required",
+     "fieldId": "needs_delivery"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity",
+    "needs_delivery",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "device_no": "示例",
+    "emergency_contact": "示例",
+    "needs_delivery": false,
+    "quantity": "1"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": null,
+    "device_no": "示例",
+    "needs_delivery": false,
+    "quantity": "1",
+    "subsidy_amount": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    }
+   ],
+   "ignoredHidden": [
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity",
+    "needs_delivery",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "contact_note": "",
+    "device_kind": "walker",
+    "needs_delivery": true
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": "",
+    "quantity": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "device_kind",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "device_kind": "walker",
+    "device_no": "示例",
+    "quantity": "0",
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind",
+    "subsidy_amount"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "emergency_contact": "示例",
+    "needs_delivery": false,
+    "quantity": "0"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": null,
+    "device_no": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    },
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    }
+   ],
+   "ignoredHidden": [
+    "needs_delivery",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_kind": "other",
+    "emergency_contact": "示例",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": "示例",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "subsidy_amount"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "contact_note": "示例",
+    "device_no": "示例",
+    "quantity": "0"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": "示例",
+    "quantity": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "device_no"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "contact_note": "示例",
+    "device_kind": "wheelchair",
+    "needs_delivery": true,
+    "quantity": "0",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": "示例",
+    "quantity": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "device_kind",
+    "subsidy_amount",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_kind": "wheelchair",
+    "emergency_contact": "",
+    "needs_delivery": false,
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": "",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "subsidy_amount",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "contact_note": "",
+    "emergency_contact": "",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": "",
+    "quantity": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "subsidy_amount",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "",
+    "device_kind": "other",
+    "emergency_contact": "示例",
+    "needs_delivery": false,
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "subsidy_amount",
+    "needs_delivery",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "contact_note": "",
+    "emergency_contact": "",
+    "needs_delivery": true,
+    "quantity": "1"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": "",
+    "device_kind": null,
+    "device_no": null,
+    "needs_delivery": true,
+    "quantity": "1",
+    "subsidy_amount": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    },
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    }
+   ],
+   "ignoredHidden": [
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity",
+    "needs_delivery",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "device_kind": "other",
+    "device_no": "",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind",
+    "subsidy_amount"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_no": "",
+    "quantity": "1",
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": "1",
+    "subsidy_amount": "1.00"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "needs_delivery": false
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "",
+    "device_kind": "walker",
+    "device_no": "",
+    "emergency_contact": "示例",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind",
+    "subsidy_amount",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_no": "示例",
+    "needs_delivery": false
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "device_kind": "other",
+    "needs_delivery": false,
+    "quantity": "1",
+    "subsidy_amount": "1.00"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": "1",
+    "subsidy_amount": "1.00"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_kind",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "needs_delivery": true,
+    "quantity": "1"
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": null,
+    "quantity": "1",
+    "subsidy_amount": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    },
+    {
+     "code": "required",
+     "fieldId": "emergency_contact"
+    }
+   ],
+   "ignoredHidden": [
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity",
+    "subsidy_amount"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "contact_note": "示例",
+    "quantity": 0,
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": false,
+    "contact_note": "示例",
+    "quantity": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "subsidy_amount"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "device_kind": "wheelchair",
+    "device_no": "示例",
+    "needs_delivery": false
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": "wheelchair",
+    "device_no": "示例",
+    "quantity": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "emergency_contact": "",
+    "quantity": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": "",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "device_kind": "walker",
+    "quantity": "0",
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": "walker",
+    "device_no": null,
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    }
+   ],
+   "ignoredHidden": [
+    "subsidy_amount"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "device_kind": "walker",
+    "device_no": "",
+    "emergency_contact": "示例",
+    "needs_delivery": true,
+    "quantity": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": null,
+    "emergency_contact": "示例",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind",
+    "needs_delivery"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "emergency_contact",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": "示例",
+    "device_kind": "walker",
+    "device_no": "示例",
+    "emergency_contact": "示例",
+    "quantity": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "示例",
+    "quantity": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [
+    "device_no",
+    "device_kind",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "emergency_contact": "",
+    "needs_delivery": true,
+    "subsidy_amount": 0
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": true,
+    "contact_note": null,
+    "device_kind": null,
+    "device_no": null,
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "device_no"
+    },
+    {
+     "code": "required",
+     "fieldId": "device_kind"
+    }
+   ],
+   "ignoredHidden": [
+    "subsidy_amount",
+    "needs_delivery",
+    "emergency_contact"
+   ],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "device_kind",
+    "device_no",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {
+    "contact_note": ""
+   },
+   "definition": "sample",
+   "effective": {
+    "carry_device": null,
+    "contact_note": "",
+    "quantity": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "carry_device"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "carry_device",
+    "contact_note",
+    "quantity"
+   ]
+  },
+  {
+   "answers": {},
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false,
+    "note": "x",
+    "pick": "a"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "note",
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.10",
+    "flag": true,
+    "note": "",
+    "pick": "a",
+    "qty": "0"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": "",
+    "pick": "a",
+    "qty": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "flag": true,
+    "note": "n",
+    "pick": "b",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": "0.09",
+    "flag": true,
+    "note": "n",
+    "pick": "b",
+    "qty": "1"
+   },
+   "errors": [],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.10",
+    "flag": true,
+    "note": "n",
+    "pick": "b",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": "0.10",
+    "flag": true,
+    "follow": null,
+    "note": "n",
+    "pick": "b",
+    "qty": "1"
+   },
+   "errors": [],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty",
+    "amount",
+    "follow"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "device_kind": "walker",
+    "device_no": "D1",
+    "needs_delivery": false,
+    "quantity": "2",
+    "subsidy_amount": "0.10"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": false,
+    "device_no": "SHOULD_HIDE",
+    "emergency_contact": "138"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": null,
+    "quantity": "0",
+    "subsidy_amount": "1.00"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "quantity": "0.5"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "carry_device": true,
+    "quantity": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {},
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": 0,
+    "flag": true,
+    "follow": "",
+    "note": "",
+    "pick": "a",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": "",
+    "pick": "a",
+    "qty": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "amount",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": true,
+    "follow": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": null,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "note": "示例",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": null,
+    "flag": null,
+    "qty": "1"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "amount": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "flag": true,
+    "pick": "b",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": null,
+    "qty": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "pick",
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "note": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": 0,
+    "pick": "b"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "pick",
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": true,
+    "follow": "示例",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": null,
+    "qty": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "note": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "note": "",
+    "pick": "a",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": null,
+    "flag": null,
+    "qty": "1"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "flag": true,
+    "follow": "",
+    "note": "示例",
+    "pick": "b"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": "示例",
+    "pick": "b",
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "amount",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "flag": true,
+    "pick": "b",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": null,
+    "qty": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "pick",
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "pick": "b"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "flag": false
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": "0.09",
+    "flag": null,
+    "qty": "1"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "follow": "",
+    "note": "",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "flag": false,
+    "note": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "note",
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "flag": true
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": null,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "flag": true,
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": null,
+    "qty": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": 0,
+    "note": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false,
+    "follow": "示例",
+    "pick": "a"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "pick",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "follow": "示例",
+    "note": "示例",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "follow": "",
+    "pick": "a"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "pick",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "pick": "b",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "pick": "b",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": null,
+    "flag": null,
+    "qty": "1"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "follow": "示例",
+    "note": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": true,
+    "note": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": "示例",
+    "pick": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "pick"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": 0,
+    "flag": false,
+    "follow": "",
+    "note": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "note",
+    "amount",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "note": "",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": null,
+    "flag": null,
+    "qty": "1"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "flag": true,
+    "note": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": "",
+    "pick": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "pick"
+    }
+   ],
+   "ignoredHidden": [
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "follow": "",
+    "note": "",
+    "pick": "b",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "pick",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "flag": false
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "follow": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": 0,
+    "follow": "",
+    "note": "示例",
+    "pick": "b"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "pick",
+    "amount",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "flag": false,
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": "0.09",
+    "flag": false,
+    "qty": "1"
+   },
+   "errors": [],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false,
+    "follow": "",
+    "note": "",
+    "pick": "a",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": null,
+    "flag": false,
+    "qty": "1"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "note",
+    "pick",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "follow": "",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": "0.09",
+    "flag": null,
+    "qty": "1"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "follow": "",
+    "note": "",
+    "pick": "a",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": null,
+    "flag": null,
+    "qty": "1"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "pick",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "follow": "示例",
+    "note": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "amount",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {},
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "flag": false,
+    "follow": "",
+    "note": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "note",
+    "amount",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "follow": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "amount",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "note": "",
+    "pick": "b",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": null,
+    "flag": null,
+    "qty": "1"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "note": "示例",
+    "pick": "b"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "flag": false,
+    "note": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "note",
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "flag": false,
+    "note": "示例",
+    "pick": "b",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": "0.09",
+    "flag": false,
+    "qty": "1"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "note",
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false,
+    "pick": "b"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false,
+    "follow": "",
+    "pick": "a",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "pick",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "pick": "a"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "flag": false,
+    "follow": "",
+    "note": "示例",
+    "pick": "a"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "note",
+    "pick",
+    "amount",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "note": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "follow": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "note": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "note": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "flag": true,
+    "follow": "示例",
+    "pick": "a",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": null,
+    "qty": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "pick",
+    "amount",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "flag": false,
+    "follow": "",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "amount",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "note": "示例",
+    "pick": "b",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "note": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "flag": false,
+    "pick": "b"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "pick",
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": 0,
+    "flag": true,
+    "pick": "b"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": null,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "pick",
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": true,
+    "note": "示例",
+    "pick": "b",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": "示例",
+    "pick": "b",
+    "qty": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false,
+    "pick": "b",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "flag": true,
+    "note": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": "示例",
+    "pick": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "pick"
+    }
+   ],
+   "ignoredHidden": [
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "follow": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false,
+    "follow": "示例",
+    "note": "示例",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "note",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "follow": "示例",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": null,
+    "flag": null,
+    "qty": "1"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "note": "示例",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": true,
+    "note": "",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": "",
+    "pick": null,
+    "qty": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "pick"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": true,
+    "pick": "b"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": null,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "flag": true,
+    "note": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": "示例",
+    "pick": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "pick"
+    }
+   ],
+   "ignoredHidden": [
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "flag": true,
+    "follow": "",
+    "note": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": "示例",
+    "pick": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "pick"
+    }
+   ],
+   "ignoredHidden": [
+    "amount",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "follow": "",
+    "note": "",
+    "pick": "a"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "pick",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "note": "示例",
+    "pick": "b",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": null,
+    "flag": null,
+    "qty": "1"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "amount": 0,
+    "flag": false
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "pick": "a",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": "1.00",
+    "flag": null,
+    "follow": null,
+    "qty": "1"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount",
+    "follow"
+   ]
+  },
+  {
+   "answers": {
+    "note": "示例",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": null,
+    "flag": null,
+    "qty": "1"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "follow": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "amount",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "pick": "b",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": "0.09",
+    "flag": null,
+    "qty": "1"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "flag": true
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": null,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "note",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false,
+    "pick": "a",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "follow": "示例",
+    "pick": "a"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "pick",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "pick": "a"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "flag": true,
+    "follow": "示例",
+    "note": "",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": "",
+    "pick": null,
+    "qty": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "pick"
+    }
+   ],
+   "ignoredHidden": [
+    "amount",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": true,
+    "follow": "示例",
+    "note": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": "示例",
+    "pick": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "pick"
+    }
+   ],
+   "ignoredHidden": [
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false,
+    "follow": "",
+    "pick": "b"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "pick",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false,
+    "follow": "示例",
+    "pick": "a",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": null,
+    "flag": false,
+    "qty": "1"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "pick",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "note": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": true,
+    "follow": "",
+    "note": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": "示例",
+    "pick": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "pick"
+    }
+   ],
+   "ignoredHidden": [
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false,
+    "follow": "",
+    "pick": "a",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "pick",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": true,
+    "follow": "示例",
+    "note": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": "",
+    "pick": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "pick"
+    }
+   ],
+   "ignoredHidden": [
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "follow": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": 0,
+    "flag": true,
+    "note": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": "示例",
+    "pick": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "pick"
+    }
+   ],
+   "ignoredHidden": [
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": true
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": null,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "note",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": 0,
+    "flag": false,
+    "follow": "",
+    "note": "示例",
+    "pick": "b"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "note",
+    "pick",
+    "amount",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "pick": "b"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "note": "示例",
+    "pick": "a",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "follow": "示例",
+    "note": "示例",
+    "pick": "b",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "pick",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false,
+    "follow": "示例",
+    "pick": "a"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": null
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "pick",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "flag": false,
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": "1.00",
+    "flag": false,
+    "follow": null,
+    "qty": "1"
+   },
+   "errors": [],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty",
+    "amount",
+    "follow"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "note": "",
+    "pick": "b"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "pick",
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "pick": "b",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": 0,
+    "follow": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "amount",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": true,
+    "note": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": "",
+    "pick": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "pick"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "note",
+    "pick",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "pick": "a",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": "0"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "follow": "示例",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": "0.09",
+    "flag": null,
+    "qty": "1"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false,
+    "pick": "b",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": false,
+    "qty": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "note": "示例"
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "0.09",
+    "note": ""
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "amount"
+   ],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "flag": false,
+    "follow": "示例",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": null,
+    "flag": false,
+    "qty": "1"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount"
+   ]
+  },
+  {
+   "answers": {},
+   "definition": "edge",
+   "effective": {
+    "flag": null,
+    "qty": null
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [],
+   "visible": [
+    "flag",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": 0,
+    "flag": true,
+    "follow": "",
+    "qty": 0
+   },
+   "definition": "edge",
+   "effective": {
+    "flag": true,
+    "note": null,
+    "qty": "0"
+   },
+   "errors": [],
+   "ignoredHidden": [
+    "amount",
+    "follow"
+   ],
+   "visible": [
+    "flag",
+    "note",
+    "qty"
+   ]
+  },
+  {
+   "answers": {
+    "amount": "1.00",
+    "follow": "示例",
+    "note": "示例",
+    "pick": "b",
+    "qty": "1"
+   },
+   "definition": "edge",
+   "effective": {
+    "amount": "1.00",
+    "flag": null,
+    "follow": "示例",
+    "qty": "1"
+   },
+   "errors": [
+    {
+     "code": "required",
+     "fieldId": "flag"
+    }
+   ],
+   "ignoredHidden": [
+    "note",
+    "pick"
+   ],
+   "visible": [
+    "flag",
+    "qty",
+    "amount",
+    "follow"
+   ]
+  }
+ ],
+ "definitions": {
+  "edge": {
+   "fields": [
+    {
+     "condition": null,
+     "id": "flag",
+     "label": "开关",
+     "position": 0,
+     "required": true,
+     "type": "boolean"
+    },
+    {
+     "condition": {
+      "fieldId": "flag",
+      "kind": "equals",
+      "operand": true
+     },
+     "id": "note",
+     "label": "说明",
+     "position": 1,
+     "required": false,
+     "type": "text"
+    },
+    {
+     "condition": {
+      "items": [
+       {
+        "fieldId": "flag",
+        "kind": "equals",
+        "operand": true
+       },
+       {
+        "item": {
+         "fieldId": "note",
+         "kind": "isEmpty"
+        },
+        "kind": "not"
+       }
+      ],
+      "kind": "and"
+     },
+     "id": "pick",
+     "label": "选择",
+     "options": [
+      {
+       "label": "A",
+       "value": "a"
+      },
+      {
+       "label": "B",
+       "value": "b"
+      }
+     ],
+     "position": 2,
+     "required": true,
+     "type": "single_select"
+    },
+    {
+     "condition": {
+      "fieldId": "qty",
+      "kind": "num",
+      "op": "ge",
+      "operand": "1"
+     },
+     "id": "amount",
+     "label": "金额",
+     "position": 3,
+     "required": false,
+     "scale": 2,
+     "type": "decimal"
+    },
+    {
+     "condition": null,
+     "id": "qty",
+     "label": "数量",
+     "position": 4,
+     "required": false,
+     "scale": 0,
+     "type": "decimal"
+    },
+    {
+     "condition": {
+      "fieldId": "amount",
+      "kind": "num",
+      "op": "gt",
+      "operand": "0.09"
+     },
+     "id": "follow",
+     "label": "追问",
+     "position": 5,
+     "required": false,
+     "type": "text"
+    }
+   ],
+   "schemaVersion": 1
+  },
+  "sample": {
+   "fields": [
+    {
+     "condition": null,
+     "id": "carry_device",
+     "label": "是否携带设备",
+     "position": 0,
+     "required": true,
+     "type": "boolean"
+    },
+    {
+     "condition": {
+      "fieldId": "carry_device",
+      "kind": "equals",
+      "operand": true
+     },
+     "id": "device_no",
+     "label": "设备编号",
+     "position": 1,
+     "required": true,
+     "type": "text"
+    },
+    {
+     "condition": {
+      "fieldId": "carry_device",
+      "kind": "equals",
+      "operand": true
+     },
+     "id": "device_kind",
+     "label": "设备类别",
+     "options": [
+      {
+       "label": "轮椅",
+       "value": "wheelchair"
+      },
+      {
+       "label": "助行器",
+       "value": "walker"
+      },
+      {
+       "label": "其他",
+       "value": "other"
+      }
+     ],
+     "position": 2,
+     "required": true,
+     "type": "single_select"
+    },
+    {
+     "condition": null,
+     "id": "quantity",
+     "label": "设备数量",
+     "position": 3,
+     "required": false,
+     "scale": 0,
+     "type": "decimal"
+    },
+    {
+     "condition": {
+      "fieldId": "quantity",
+      "kind": "num",
+      "op": "gt",
+      "operand": "0"
+     },
+     "id": "subsidy_amount",
+     "label": "申请补贴金额（元，两位小数）",
+     "position": 4,
+     "required": false,
+     "scale": 2,
+     "type": "decimal"
+    },
+    {
+     "condition": {
+      "items": [
+       {
+        "fieldId": "carry_device",
+        "kind": "equals",
+        "operand": true
+       },
+       {
+        "fieldId": "quantity",
+        "kind": "num",
+        "op": "ge",
+        "operand": "1"
+       }
+      ],
+      "kind": "and"
+     },
+     "id": "needs_delivery",
+     "label": "是否需要送货上门",
+     "position": 5,
+     "required": true,
+     "type": "boolean"
+    },
+    {
+     "condition": null,
+     "id": "contact_note",
+     "label": "备注",
+     "position": 6,
+     "required": false,
+     "type": "text"
+    },
+    {
+     "condition": {
+      "items": [
+       {
+        "item": {
+         "fieldId": "carry_device",
+         "kind": "equals",
+         "operand": true
+        },
+        "kind": "not"
+       },
+       {
+        "fieldId": "contact_note",
+        "kind": "isEmpty"
+       }
+      ],
+      "kind": "and"
+     },
+     "id": "emergency_contact",
+     "label": "紧急联系人电话（仅在不携带设备时需要）",
+     "position": 7,
+     "required": true,
+     "type": "text"
+    }
+   ],
+   "schemaVersion": 1
+  }
+ },
+ "note": "Generated by backend/scripts/gen_parity.py. Both engines must produce these results."
+}
